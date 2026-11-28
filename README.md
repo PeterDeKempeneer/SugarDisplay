@@ -1,6 +1,6 @@
-# SugarDisplay
+<img width="970" height="768" alt="image" src="https://github.com/user-attachments/assets/c7899797-c4a1-4f6e-8063-cfc11e2dcf30" /># SugarDisplay
 
-A **SugarPixel-inspired** bedside/desk blood glucose monitor firmware for **ESP32-S3 3.5" 320×480 IPS Capacitive Touch** displays, pulling live CGM data from **Nightscout**.
+A bedside/desk blood glucose monitor firmware for **ESP32-S3 3.5" 320×480 IPS Capacitive Touch** displays, pulling live CGM data from **Nightscout**.
 
 ## Features
 
