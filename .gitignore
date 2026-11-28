@@ -1,0 +1,20 @@
+# PlatformIO build & library cache
+.pio/
+.pioenvs/
+.piolibdeps/
+
+# Visual Studio / VS Code / IDE metadata
+.vs/
+.vscode/
+*.suo
+*.user
+*.sln.docstates
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Local secrets / overrides (if ever added)
+include/secrets.h
+*.local.ini
